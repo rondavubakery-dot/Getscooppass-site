@@ -1,0 +1,20 @@
+# ScoopPass
+
+> ScoopPass is pre-pay ordering for independent food and dessert vendors who sell at schools and large events — parents pay ahead by link or QR, the vendor knows exact counts, $99 once, $0 monthly, $1 per order paid by the parent.
+
+## Pricing
+
+- $99 once (one-time setup)
+- $0 monthly
+- $1 per order, paid by the parent
+
+## Key pages
+
+- [Homepage](https://getscooppass.com/): Overview of ScoopPass pre-pay ordering for schools and large events.
+- [For Vendors](https://getscooppass.com/vendors/): How independent food and dessert vendors use ScoopPass.
+- [For Fundraisers](https://getscooppass.com/fundraisers/): How schools, PTOs, and fundraiser organizers use ScoopPass.
+- [For Organizers](https://getscooppass.com/organizers/): How event organizers use ScoopPass.
+
+## Contact
+
+- Support: rondavubakery@gmail.com
